@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>Modern Dictionary App</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+    <div class="container">
+
+        <header class="app-header">
+            <h1>Voice Dictionary App</h1>
+        </header>
+
+        <form class="search-form">
+            <input type="text" placeholder="Type a word..." id="word-input">
+            <button type="button" id="mic-btn">🎙️</button>
+            <button type="submit">Search</button>
+        </form>
+
+        <div class="dictionary-app">
+            <div id="status-message" class="welcome-message card">Search a word to get its definition!</div>
+        </div>
+
+    </div>
+    <script src="script.js" defer></script> 
+</body>
+</html>
